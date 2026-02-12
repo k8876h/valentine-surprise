@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Love 💝</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Welcome Screen -->
+    <div id="welcome-screen" class="screen active">
+        <div class="container">
+            <h1 class="title">Click to Enter 💖</h1>
+            <div class="heart-container">
+                <div class="heart" id="enter-heart">
+                    <i class="fas fa-heart"></i>
+                </div>
+            </div>
+            <p class="hint">Tap the heart to begin (u ready babe?)</p>
+		<p> hope u are! </p>
+        </div>
+    </div>
+
+    <!-- Valentine Question Screen -->
+    <div id="valentine-screen" class="screen hidden">
+        <div class="container">
+            <h1 class="title">Will you be my Valentine? 💕</h1>
+            <div class="sticker-container">
+                <div class="sticker">💘</div>
+            </div>
+            <div class="button-container">
+                <button id="yes-btn" class="btn yes-btn">YES! 💝</button>
+                <button id="no-btn" class="btn no-btn">No 😅</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Are You Sure Screen -->
+    <div id="sure-screen" class="screen hidden">
+        <div class="container">
+            <h1 class="title">Are you sure? 🥺</h1>
+            <div class="sticker-container">
+                <div class="sticker sad">😢</div>
+                <div class="sticker">💔</div>
+            </div>
+            <p class="message">Please click yes! I will be sad... please...</p>
+            <div class="button-container">
+                <button id="sure-yes-btn" class="btn yes-btn">YES! 💝</button>
+                <button id="still-no-btn" class="btn no-btn">Still No 😅</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Final Yes Only Screen -->
+    <div id="final-yes-screen" class="screen hidden">
+        <div class="container">
+            <h1 class="title">Will you be my Valentine? 💕</h1>
+            <div class="sticker-container">
+                <div class="sticker big">🥰</div>
+            </div>
+            <div class="button-container single-button">
+                <button id="final-yes-btn" class="btn final-yes-btn">
+                    <i class="fas fa-heart"></i> YES! DEFINITELY ABSOLUTELY! <i class="fas fa-heart"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gift Selection Screen -->
+    <div id="gift-screen" class="screen hidden">
+        <div class="container">
+            <h1 class="title">Yayyy! Here is 2 Gifts 💝<br><span class="subtitle">Choose 1 (take your time both are yours)</span></h1>
+            
+            <div class="gift-options">
+                <div class="gift-option" id="gift1">
+                    <div class="gift-box">
+                        <i class="fas fa-ticket-alt gift-icon"></i>
+                        <h3>Special Coupons</h3>
+                        <p>3 lovely coupons</p>
+                    </div>
+                </div>
+                
+                <div class="gift-option" id="gift2">
+                    <div class="gift-box">
+                        <i class="fas fa-scroll gift-icon"></i>
+                        <h3>Love Letter</h3>
+                        <p>A special note</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gift 1: Coupons -->
+    <div id="gift1-screen" class="screen hidden">
+        <div class="container">
+            <h1 class="title">Special Coupons!!!! 💝</h1>
+            
+            <div class="coupons-container">
+                <!-- Coupon 1: Long Hugs -->
+                <div class="coupon coupon-1">
+                    <div class="coupon-shape">
+                        <div class="coupon-header">
+                            <i class="fas fa-heart"></i>
+                            <h3>Long Hugs</h3>
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <div class="coupon-content">
+                            <div class="coupon-details">
+                                <p class="coupon-title">Unlimited Hugs Coupon</p>
+                                <ul class="coupon-features">
+                                    <li>• No time limit</li>
+                                    <li>• Anytime you want</li>
+                                    <li>• No expiry date</li>
+                                    <li>• Extra tight hugs included :p (yes u heard me)</li>
+                                </ul>
+                                <div class="coupon-footer">
+                                    <p class="validity">Valid: Forever ♾️</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Coupon 2: Snack Run -->
+                <div class="coupon coupon-2">
+                    <div class="coupon-shape">
+                        <div class="coupon-header">
+                            <i class="fas fa-cookie-bite"></i>
+                            <h3>Snack Run</h3>
+                            <i class="fas fa-cookie-bite"></i>
+                        </div>
+                        <div class="coupon-content">
+                            <div class="coupon-details">
+                                <p class="coupon-title">Any Snack Run on Me!</p>
+                                <ul class="coupon-features">
+                                    <li>• Your favorite snacks</li>
+                                    <li>• Anytime cravings</li>
+                                    <li>• Unlimited uses</li>
+                                    <li>• yes yes I belanja </li>
+                                </ul>
+                                <div class="coupon-footer">
+                                    <p class="validity">Valid: Always 🍫</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Coupon 3: Tiny Handmade Surprise -->
+                <div class="coupon coupon-3">
+                    <div class="coupon-shape">
+                        <div class="coupon-header">
+                            <i class="fas fa-gift"></i>
+                            <h3>Tiny Surprise</h3>
+                            <i class="fas fa-gift"></i>
+                        </div>
+                        <div class="coupon-content">
+                            <div class="coupon-details">
+                                <p class="coupon-title">Handmade Surprise Coupon</p>
+                                <ul class="coupon-features">
+                                    <li>• 1 handmade surprise</li>
+                                    <li>• Made with love</li>
+                                    <li>• Could be anythinggg</li>
+                                    <li>• Redeem anytime</li>
+                                </ul>
+                                <div class="coupon-footer">
+                                    <p class="validity">Valid: Whenever 🎁</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="coupon-instructions">
+                <p><i class="fas fa-info-circle"></i> Just show me this coupon anytime you want to redeem!</p>
+            </div>
+            
+            <div class="back-btn-container">
+                <button class="back-btn" id="back-to-gifts">
+                    <i class="fas fa-arrow-left"></i> Back to Gifts
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gift 2: Love Letter -->
+    <div id="gift2-screen" class="screen hidden">
+        <div class="container">
+            <h1 class="title">A Love Letter 💌</h1>
+            
+            <div class="paper-container">
+                <div class="paper">
+                    <div class="paper-content">
+                        <div class="paper-header">
+                            <div class="wax-seal">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <h2>My Babyyyyyyyy,</h2>
+                            <p class="date">14 February 2026</p>
+                        </div>
+                        
+                        <div class="paper-body">
+                            <div class="note">
+                                <p>My darling,</p>
+                                <p>I have been thinking about you a lot and I wanted to write this for you. I don't expect things to feel perfect all the time because feelings can change, it can get confusing but that does not scare me. What matters to me is being here with you through everything like all of it. You don't have to feel sparks every second or be a certain way for me. I rlly care about you for who you are. If you ever doubt yourself just remember that you matter a lot to me and I will always learn and grow. No matter what today is like, I am grateful for the time we share. I love you and Happy Valentine's Day</p>
+                                <p>Always, me</p>
+                                <p class="signature">Your Valentine </p>
+                            </div>
+                        </div>
+                        
+                        <div class="paper-footer">
+                            <div class="decoration">
+                                <i class="fas fa-heart"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-heart"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="back-btn-container">
+                <button class="back-btn" id="back-to-gifts2">
+                    <i class="fas fa-arrow-left"></i> Back to Gifts
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Surprise Ending Screen -->
+    <div id="surprise-screen" class="screen hidden">
+        <div class="container">
+            <h1 class="title">One More Thing... 💝</h1>
+            <div class="sticker-container">
+                <div class="sticker big">🎉</div>
+                <div class="sticker">💖</div>
+                <div class="sticker big">🎁</div>
+            </div>
+            <p class="message" style="font-size: 1.4em; margin: 30px 0;">
+                Check under your pillow tonight for a real surprise! 😊
+            </p>
+            <div class="coupon-instructions" style="background: linear-gradient(45deg, #ffccdd, #ffb6c1); border-color: #ff4d8d;">
+                <p style="color: #ff4d8d;"><i class="fas fa-heart"></i> You mean the world to me! <i class="fas fa-heart"></i></p>
+            </div>
+            <div class="back-btn-container">
+                <button class="back-btn" id="back-to-start">
+                    <i class="fas fa-redo"></i> Start Over
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio Player -->
+    <div class="audio-player">
+        <button id="music-toggle">
+            <i class="fas fa-music"></i>
+        </button>
+        <audio id="background-music" loop>
+            <source src="https://assets.mixkit.co/music/preview/mixkit-loving-you-117.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <!-- Floating Hearts -->
+    <div id="hearts-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
